@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FreeFlix</string>
+    <string name="title_continue_watching">Continue Watching</string>
+    <string name="title_browse">Browse</string>
+    <string name="title_search">Search</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

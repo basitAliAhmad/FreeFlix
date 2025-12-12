@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_continue_watching"
+        android:icon="@android:drawable/stat_notify_sync"
+        android:title="@string/title_continue_watching" />
+
+    <item
+        android:id="@+id/navigation_browse"
+        android:icon="@drawable/ic_globe"
+        android:title="@string/title_browse" />
+
+    <item
+        android:id="@+id/navigation_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/title_search" />
+
+</menu>
